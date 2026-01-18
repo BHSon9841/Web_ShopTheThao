@@ -1,0 +1,33 @@
+.bannerContainer {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    /* Chiều cao của banner */
+    overflow: hidden;
+    /* Đảm bảo hình ảnh không bị vỡ */
+}
+
+.bannerImage {
+    justify-content: center;
+    margin: auto;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* Đảm bảo hình ảnh hiển thị đẹp trong khung */
+    transition: transform 0.3s ease-in-out;
+    /* Thêm hiệu ứng transition */
+}
+
+.bannerImage:hover {
+    transform: scale(1.05);
+    /* Phóng to hình ảnh 10% khi hover */
+}
+
+.bannerText {
+    position: absolute;
+    bottom: 20px;
+    color: white;
+    /* Màu nền cho chữ */
+    font-weight: bold;
+    border-radius: 5px;
+}

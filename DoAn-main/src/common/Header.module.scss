@@ -1,0 +1,125 @@
+.header {
+    background-color: #f4f8f9;
+    // position: fixed;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.header1 {
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 40px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+
+}
+
+.logo {
+    height: 40px;
+}
+
+.box-search {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ced4da;
+    border-radius: 10px;
+    width: 400px;
+    height: 37px;
+    padding: 0 10px;
+}
+
+.searchInput {
+    width: 100%;
+    border: none;
+    outline: none;
+    max-height: 30px;
+    font-size: 16px;
+}
+
+.searchIcon {
+    padding: 10px;
+    cursor: pointer;
+}
+
+.nav {
+    display: flex;
+}
+
+.navItem {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 35px;
+    margin-left: 10px;
+    text-decoration: none;
+    color: #333;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.navItem a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: inherit;
+}
+
+.icon {
+    font-size: 24px;
+}
+
+.navItem a div {
+    font-size: 10px;
+}
+
+/* Header2 Styles */
+.header2 {
+    padding: 0 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #f4f8f9;
+    left: 0;
+    right: 0;
+    z-index: 999;
+    height: 50px;
+}
+
+.header2item {
+    font-weight: 500;
+    padding: 10px 15px;
+    font-size: 16px;
+    color: #333;
+    text-decoration: none;
+    text-align: center;
+}
+
+.header2item:hover {
+    color: #007bff;
+}
+
+.header3 {
+    height: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 0;
+    background-color: #EA2027;
+    width: 100%;
+    left: 0;
+
+    z-index: 998;
+    /* Đảm bảo header3 nằm dưới header2 */
+}
+
+.timer {
+    font-size: 20px;
+    /* Kích thước chữ cho thời gian */
+    color: #ffffff;
+    /* Màu chữ */
+}

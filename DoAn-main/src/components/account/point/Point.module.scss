@@ -1,0 +1,143 @@
+.header {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0px;
+}
+
+.content1 {
+    display: flex;
+    flex-direction: row;
+    margin-top: 80px;
+    padding-top: 50px;
+    height: calc(100vh - 70px);
+}
+
+.nav {
+    width: 250px;
+    flex-shrink: 0;
+    background-color: #f8f9fa;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+}
+
+.content2 {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.content21 {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.content211,
+.content212 {
+    flex: 1;
+    min-width: 40%;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.content211 {
+    margin-right: 20px;
+    justify-content: center;
+    text-align: center;
+}
+
+.content212 {
+    margin-left: 20px;
+}
+
+.currentPoints {
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.rewardTable {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.rewardTable th,
+.rewardTable td {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+.rewardTable th {
+    background-color: #f4f4f4;
+}
+
+.content13Item {
+    width: 280px;
+    border: 1px solid #636e72;
+    justify-content: center;
+    padding-left: 10px;
+    text-align: center;
+}
+
+.content13Text1 {
+    font-size: 20px;
+    font-weight: bolder;
+    text-align: left;
+
+}
+
+.content13Text2 {
+    font-size: 15px;
+    text-align: left;
+}
+
+.content22 {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    row-gap: 20px;
+    gap: 20px;
+    padding-bottom: 30px;
+}
+
+.content22 img {
+    padding-top: 10px;
+    height: 250px;
+    width: 250px;
+    justify-content: center;
+}
+
+.content23 {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 100%;
+    margin-top: 15px;
+}
+
+.content23 h1 {
+    font-size: 27px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.content23 p {
+    font-size: 16px;
+    color: #b2bec3;
+    justify-content: center;
+}

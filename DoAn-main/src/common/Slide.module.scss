@@ -1,0 +1,62 @@
+.slide-container {
+    position: relative;
+    /* Để vị trí của các nút bấm là chính xác */
+    width: 100%;
+    /* Chiếm toàn bộ chiều rộng màn hình */
+    height: 500px;
+    /* Chiều cao cố định */
+    overflow: hidden;
+    /* Ẩn những phần nội dung không nằm trong vùng hiển thị */
+}
+
+.slide-wrapper {
+    display: flex;
+    /* Sắp xếp các slide theo chiều ngang */
+    transition: transform 0.5s ease;
+    /* Hiệu ứng chuyển động khi chuyển slide */
+    height: 100%;
+    /* Chiều cao bằng chiều cao của slide-container */
+}
+
+.slide {
+    min-width: 100%;
+    /* Mỗi slide chiếm toàn bộ chiều rộng của slide-container */
+    height: 100%;
+    /* Chiều cao của slide bằng chiều cao của slide-container */
+}
+
+.slide img {
+    width: 100%;
+    /* Đảm bảo hình ảnh chiếm toàn bộ chiều rộng của slide */
+    height: 100%;
+    /* Đảm bảo hình ảnh chiếm toàn bộ chiều cao của slide */
+    object-fit: cover;
+    /* Giữ tỷ lệ khung hình của hình ảnh và cắt nếu cần */
+}
+
+.nav-button {
+    position: absolute;
+    /* Để vị trí của nút bấm chính xác */
+    top: 50%;
+    /* Đặt nút ở giữa theo chiều dọc */
+    transform: translateY(-50%);
+    /* Căn giữa nút bấm theo chiều dọc */
+    background-color: rgba(255, 255, 255, 0.7);
+    /* Màu nền với độ trong suốt */
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    /* Padding cho nút bấm */
+    z-index: 1;
+    /* Để nút bấm nằm trên slide */
+}
+
+.prev {
+    left: 10px;
+    /* Căn lề bên trái cho nút trước */
+}
+
+.next {
+    right: 10px;
+
+}

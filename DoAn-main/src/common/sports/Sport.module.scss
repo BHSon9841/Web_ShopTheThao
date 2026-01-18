@@ -1,0 +1,36 @@
+.sportItem {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 20px;
+    justify-content: center;
+    width: 170px;
+    height: 200px;
+}
+
+.sportItem a {
+    text-decoration: none;
+    /* Loại bỏ gạch chân cho thẻ a */
+    color: inherit;
+    /* Giữ nguyên màu chữ */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* Căn giữa nội dung trong thẻ a */
+}
+
+.sportImage {
+    width: 100%;
+    height: 90%;
+}
+
+.sportName {
+    margin-top: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    /* Sửa lại đúng đơn vị */
+    text-decoration: none;
+    /* Loại bỏ gạch chân cho tên */
+    color: #000;
+    /* Màu đen cho tên */
+}

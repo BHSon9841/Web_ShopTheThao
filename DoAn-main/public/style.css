@@ -1,0 +1,12 @@
+html,
+body {
+    height: 100%;
+    /* Đặt chiều cao cho html và body */
+    margin: 0px;
+    /* Bỏ margin mặc định */
+}
+
+#root {
+    height: 100%;
+    /* Đặt chiều cao cho phần tử có id="root" */
+}

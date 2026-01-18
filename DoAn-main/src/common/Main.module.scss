@@ -1,0 +1,74 @@
+.main {
+    width: 100%;
+    height: auto;
+}
+
+.content1,
+.content2,
+.content3,
+.content4,
+.content42 {
+    margin-left: 3%;
+}
+
+.content4 {
+    margin-right: 3%;
+}
+
+h1 {
+    margin-left: 3%;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+@media (min-width: 768px) {
+    .mainContainer {
+        padding: 0 20px;
+    }
+}
+
+.content11 {
+    display: flex;
+    margin-left: 4%;
+    /* Sử dụng Flexbox */
+    /* Căn giữa các phần tử */
+    align-items: center;
+    /* Căn giữa theo chiều dọc */
+    gap: 20px;
+    /* Khoảng cách giữa các phần tử, bạn có thể điều chỉnh theo nhu cầu */
+}
+
+.content111 {
+    width: 275px;
+    height: 520px;
+    height: auto;
+}
+
+.content111 img {
+    width: 100%;
+    /* Để hình ảnh chiếm 100% chiều rộng của thẻ cha */
+    height: auto;
+    /* Tự động điều chỉnh chiều cao để giữ tỉ lệ */
+    object-fit: cover;
+    /* Giữ tỉ lệ hình ảnh khi cắt */
+}
+
+.content112 {
+    margin: 5%;
+}
+
+.content21 {
+    margin-left: 3%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    /* Khoảng cách giữa các item */
+    overflow: hidden;
+    text-decoration: none;
+}
+
+.p {
+    text-decoration: none;
+}

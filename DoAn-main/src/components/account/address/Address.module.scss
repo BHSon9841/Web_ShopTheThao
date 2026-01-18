@@ -1,0 +1,62 @@
+.header {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.content1 {
+    display: flex;
+    flex-direction: row;
+    margin-top: 80px;
+    padding-top: 50px;
+    height: calc(100vh - 70px);
+}
+
+.nav {
+    width: 250px;
+    /* Độ rộng cố định cho Nav */
+    flex-shrink: 0;
+    background-color: #f8f9fa;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+}
+
+.content2 {
+    flex: 1;
+    /* Phần còn lại cho content */
+    padding: 30px;
+    overflow-y: auto;
+    /* Cho phép cuộn nếu content dài */
+    background-color: #ffffff;
+}
+
+.content11 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #212529;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #dee2e6;
+    padding-bottom: 10px;
+}
+
+.addButton {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #a29bfe;
+    border: 2px solid #a29bfe;
+    background-color: transparent;
+    border-radius: 5px;
+
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.3s ease;
+
+    &:hover {
+        color: #6c5ce7;
+    }
+}

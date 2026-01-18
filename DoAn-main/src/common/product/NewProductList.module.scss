@@ -1,0 +1,28 @@
+.productListContainer {
+    position: relative; // Để đặt các nút vào đúng vị trí
+}
+
+.productList {
+    display: flex; // Để hiển thị sản phẩm theo hàng ngang
+    justify-content: center; // Căn giữa các sản phẩm
+    position: relative;
+    gap: 10px; // Để các nút có thể được đặt tuyệt đối bên trong
+}
+
+.prevButton,
+.nextButton {
+    position: absolute; // Đặt vị trí tuyệt đối
+    top: 50%; // Giữa theo chiều dọc
+    transform: translateY(-50%); // Căn giữa theo chiều dọc
+    cursor: pointer; // Thay đổi con trỏ chuột
+    z-index: 1; // Đảm bảo chúng hiển thị trên cùng
+    color: #333; // Màu cho các biểu tượng
+}
+
+.prevButton {
+    left: 10px; // Khoảng cách từ bên trái
+}
+
+.nextButton {
+    right: 10px; // Khoảng cách từ bên phải
+}

@@ -1,0 +1,112 @@
+.header {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.content1 {
+    display: flex;
+    flex-direction: row;
+    margin-top: 80px;
+    padding-top: 50px;
+    height: calc(100vh - 70px);
+}
+
+.nav {
+    width: 250px;
+    flex-shrink: 0;
+    background-color: #f8f9fa;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+}
+
+.content2 {
+    flex: 1;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.content21 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.content22 {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.productItem {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.productImage {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.productDetails {
+    flex: 1;
+}
+
+.productName {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.productQuantity,
+.productPrice {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.productActions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-end;
+}
+
+.rebuyButton,
+.reviewButton {
+    padding: 5px 15px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.rebuyButton {
+    background-color: #ffffff;
+    color: #a29bfe;
+    border: 2px solid #a29bfe;
+}
+
+.rebuyButton:hover {
+    background-color: #c2cbcf;
+}
+
+.reviewButton {
+    background-color: #e74c3c;
+    color: white;
+}
+
+.reviewButton:hover {
+    background-color: #c0392b;
+}
